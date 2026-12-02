@@ -124,10 +124,24 @@ def extract(source):
         if len(hits) != 1:
             raise ValueError(f'Expected one figure matching {pattern!r}; found {len(hits)}')
         return hits[0]
-    historic = {e: find_figure(rf'Historic_Suit_Map\.{code}\.{e}\.png') for e in EDATOPES}
-    bubble = {e: find_figure(rf'{code}_{e}_bub\.png') for e in EDATOPES}
-    area = {e: find_figure(rf'{code}_{e}_alluv\.png') for e in EDATOPES}
-    projection = {p: {e: find_figure(rf'One_Panel\.{code}\.{e}\.{p}\.png') for e in EDATOPES} for p in PERIODS}
+    # Availability follows the dashboard, not leftover PNGs in its figure folder.
+    # Keep the same edatopes throughout the report; incomplete ones are omitted.
+    available = []
+    for e in EDATOPES:
+        patterns = [rf'Historic_Suit_Map\.{code}\.{e}\.png',
+                    rf'{code}_{e}_bub\.png', rf'{code}_{e}_alluv\.png']
+        patterns += [rf'One_Panel\.{code}\.{e}\.{p}\.png' for p in PERIODS]
+        missing = [p for p in patterns if not any(re.fullmatch(p, f, re.I) for f in figures)]
+        if missing:
+            print(f'{source.name}: skipping {e}; {len(missing)} required figure(s) not included in dashboard', file=sys.stderr)
+        else:
+            available.append(e)
+    if not available:
+        raise ValueError('No edatope has a complete set of historical, projection, bubble and suitable-area figures')
+    historic = {e: find_figure(rf'Historic_Suit_Map\.{code}\.{e}\.png') for e in available}
+    bubble = {e: find_figure(rf'{code}_{e}_bub\.png') for e in available}
+    area = {e: find_figure(rf'{code}_{e}_alluv\.png') for e in available}
+    projection = {p: {e: find_figure(rf'One_Panel\.{code}\.{e}\.{p}\.png') for e in available} for p in PERIODS}
     pie = find_figure(rf'{code}_histpie\.png')
     def caption(name):
         if not figures[name]:
@@ -159,6 +173,7 @@ def extract(source):
         'TITLE_YAML': r_string(f'{name} ({code}): species outlook'),
         'BIBLIOGRAPHY_YAML': r_string(bibliography), 'CSL_YAML': r_string(csl),
         'SOURCE_NAME': source.name, 'FIG_PATH_R': r_string(figure_dir),
+        'AVAILABLE_EDATOPES_R': 'c(' + ', '.join(r_string(e) for e in available) + ')',
         'HISTORIC_FILES_R': r_vector(historic), 'BUBBLE_FILES_R': r_vector(bubble),
         'AREA_FILES_R': r_vector(area), 'PIE_FILE_R': r_string(pie),
         'PROJECTION_FILES_R': 'list(' + ',\n'.join(f'  {r_string(p)} = {r_vector(v)}' for p, v in projection.items()) + ')',
@@ -182,6 +197,8 @@ def extract(source):
 
 def generate(source, template, period='2041_2060', edatope='all'):
     code, data = extract(source)
+    if edatope != 'all' and r_string(edatope) not in data['AVAILABLE_EDATOPES_R']:
+        raise ValueError(f'{code}: edatope {edatope} is unavailable; choose all or an available edatope')
     data.update(PERIOD_YAML=r_string(period), EDATOPE_YAML=r_string(edatope))
     required = set(TOKEN.findall(template))
     if required != set(data):

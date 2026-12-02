@@ -142,7 +142,16 @@ current dashboards. Required figure families are
 `Historic_Suit_Map.<species>.<edatope>.png`,
 `One_Panel.<species>.<edatope>.<period>.png`,
 `<species>_<edatope>_bub.png`, `<species>_<edatope>_alluv.png`, and
-`<species>_histpie.png`, with all three edatopes and five periods.
+`<species>_histpie.png`. Each included edatope needs all five periods.
+Edatopes without a complete set of figure references in the dashboard are
+skipped, with a message during generation. For example, Py omits D6 bubble
+and suitable-area charts, so its PDF includes only C4 and B2, even if old D6
+PNG files remain in the figure folder. Referenced files that are missing from
+disk still cause an error, as do reports with no complete edatopes.
+
+`edatope: all` means all available edatopes. Two or three use landscape pages;
+one uses portrait. Selecting an unavailable edatope explicitly produces a clear
+error listing valid choices instead of silently substituting a different one.
 Filename case is resolved against the actual local files.
 
 Missing/duplicate sections, assets, or inconsistent shared captions stop
@@ -185,8 +194,8 @@ value as an integer. Run
 repository root to check this parameter handling (requires the R `yaml`
 package).
 
-The `edatope` parameter defaults to `all` (C4, B2, and D6 on landscape
-pages). Choose `C4`, `B2`, or `D6` for a portrait report containing only
+The `edatope` parameter defaults to `all` (all available edatopes).
+Choose an available `C4`, `B2`, or `D6` for a portrait report containing only
 that edatope's historical maps, projection maps, bubble charts, and
 suitable-area charts. Orientation is set automatically during rendering;
 no separate format or orientation option is required. The historical map
@@ -228,8 +237,8 @@ download button.
 
 ## Layout and parameter scope
 
--   With `edatope: all`, landscape letter pages keep C4, B2, and D6 side
-    by side, in dashboard order. A single edatope uses portrait letter
+-   With `edatope: all`, multiple available edatopes appear side by side
+    on landscape letter pages. A single edatope uses portrait letter
     pages.
 -   `time_period` selects the `One_Panel.Fd.<edatope>.<period>.png`
     maps.
