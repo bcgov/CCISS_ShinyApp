@@ -291,22 +291,22 @@ species_outlooks <- data.frame(
       "and forest health considerations."
     ),
     paste(
-      "View the province-wide CCISS outlook for Lodgepole pine,",
+      "View the province-wide CCISS outlook for lodgepole pine,",
       "including historical suitability, future projections,",
       "and forest health considerations."
     ),
     paste(
-      "View the province-wide CCISS outlook for Interior spruce,",
+      "View the province-wide CCISS outlook for interior spruce,",
       "including historical suitability, future projections,",
       "and forest health considerations."
     ),
     paste(
-      "View the province-wide CCISS outlook for Interior spruce,",
+      "View the province-wide CCISS outlook for ponderosa pine,",
       "including historical suitability, future projections,",
       "and forest health considerations."
     ),
     paste(
-      "View the province-wide CCISS outlook for Interior spruce,",
+      "View the province-wide CCISS outlook for western hemlock,",
       "including historical suitability, future projections,",
       "and forest health considerations."
     )
