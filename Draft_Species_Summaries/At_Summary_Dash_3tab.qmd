@@ -117,13 +117,13 @@ fig("Historic_Suit_Map.At.D6.png")
 
 The pie chart to the right depicts the distribution of the total environmentally suitable area of At in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
 
-Trembling aspen is most common in the Boreal White and Black Spruce (BWBS) and warmer Sub-Boreal Spruce (SBS) zones. In the BWBS, it has high suitability in medium/mesic (C4) sites in the BWBSdk and BWBSmw, moderate (E2) suitability in the BWBSmk, and low (E3) suitability in the BWBSwk. Poor/subxeric (B2) and Rich/hygric edatopes have low suitability for At, except for BWBSvk in the far northwest corner of the province, where B2 sites have moderate suitability. In the SBS, At has high suitability in dry subzones (e.g., SBSdk) ...(pausing interpretation here due to bugs in the map)
+Trembling aspen is most abundant in the Boreal White and Black Spruce (BWBS) and warmer Sub-Boreal Spruce (SBS) zones. In the BWBS, it co-occurs often with white spruce, and has high suitability in medium/mesic (C4) sites in the BWBSdk and BWBSmw, moderate (E2) suitability in the BWBSmk, and low (E3) suitability in the BWBSwk. Poor/subxeric (B2) and Rich/hygric edatopes have low suitability for At, except for BWBSvk in the far northwest corner of the province, where B2 sites have moderate suitability. In the SBS, At occurs frequently in younger forests with lodgepole pine and paper birch, and has high suitability in dry subzones (e.g., SBSdk) ...(pausing interpretation here due to bugs in the map)
 
-At also occurs in the wetter and warmer Interior Cedar-Hemlock (ICH) zone, but is not particularly common except in drier areas and areas with more frequent fire disturbance [@centre_for_forest_conservation_genetics_cataloguing_nodate]. As an example, this is reflected in the CCISS tool by high (E1) suitability in ICHmc1-2 near Smithers, and low (E3) suitability in the nearby ICHvc. Similarly, it occurs infrequently but has high suitability in dry subzones of the Interior Douglas-fir (IDF) zone (e.g., IDFdk5 in the Rocky Mountain Trench).
+At also occurs in the wetter and warmer Interior Cedar-Hemlock (ICH) zone, but is not particularly common except in drier areas and areas with more frequent fire disturbance, where it co-occurs with paper birch [@centre_for_forest_conservation_genetics_cataloguing_nodate]. As an example, it has high (E1) suitability in ICHmc1-2 near Smithers, and low (E3) suitability in the nearby ICHvc. Similarly, it occurs infrequently but has high suitability in dry subzones of the Interior Douglas-fir (IDF) zone (e.g., IDFdk5 in the Rocky Mountain Trench).
 
 At can be found infrequently in the Sub-Boreal Pine--Spruce (SBPS) zone on the Interior Plateau, with wetter subzones having higher suitability than drier ones (e.g., zonal C4 sites in SBPSmc with high (E1) suitability versus nearby SBPSdc with low (E3) suitability). 
 
-At higher elevations, At can be found in the Montane Spruce (MS) zone in the drier subzones (e.g., MSdm1 in the Okanagan Highland and MSdk and MSdw in the Rocky Mountain Trench), and, less commonly and with lower suitability, in the ESSF (e.g., moderate E2 suitability in ESSFwk1 in the Columbia mountains) and SWB (e.g., SWBun1 in northwest BC).
+At higher elevations, At can be found as a minor tree species in the Montane Spruce (MS) zone in the drier subzones (e.g., MSdm1 in the Okanagan Highland and MSdk and MSdw in the Rocky Mountain Trench), and, less commonly and with lower suitability, in the ESSF (e.g., moderate E2 suitability in ESSFwk1 in the Columbia mountains) and SWB (e.g., SWBun1 in northwest BC).
 
 
 ### Pie chart
@@ -494,9 +494,20 @@ fig("At_D6_alluv.png")
 
 **Biotic factors**
 There are 33 insect pests and 14 pathogens listed for trembling aspen (At) by [@NRCanTremblingAspen], but overall they present a low (insect) and moderate (fungus) risk to the species [@klinka_distribution_2000]. 
+
+Intense attack from larval defoliators might kill young trees, but some insects (like the Bruce Spanworm, *Operophtera bruceata*) feed early enough in the growing season that infested trees can still grow new leaves [@burleigh2014_forest_damage_bc]. Severe infestation of defoliatiors reduces photosynthesis and water vapour conductance, which can reduce radial growth, or result in branch mortality or top-kill, but does not often lead to full mortality of mature trees. However, trees weakened by repeated defoliation become more susceptible to fungal infection and damage from drought or frost [@burleigh2014_forest_damage_bc].
+
+Boring insects (such as the Poplar borer, *Saperda calcarata*) tend to weaken stems both directly, by creating tunnels through the wood, and indirectly by attracting woodpecker predators that create holes to access the larvae [@burleigh2014_forest_damage_bc]. This damage rarely causes mortality but makes infested trees vulnerable to secondary infections and damage.
+
+
+
+Notes to delete:
 *Foliage/bud damage*
 - Aspen serpentine leaf miner (*Phyllocnistis populiella*): mining reduces photosynthesis and water vapour conductance, which in a heavy attack can cause limb dieback or tree mortality. Leaves appear bleached.
+- Leaf skeletonizers, such as the Aspen Skeletonizer (*Phratora purpurea purpurea*).
 - Aspen twoleaf tier (*Enargia decolor*)
+-Forest tent caterpillar (*Malacosoma disstria*) mostly attacks At, but also other Populus and Betula spp.
+
 
 For more information see the [Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf). 
 To view forest health risk across BGC subzone by tree species and biotic factor see the "Forest Health" tab of the [By-BEC Portal](https://thebeczone.ca/shiny/bybecmap/).
@@ -506,6 +517,9 @@ To view forest health risk across BGC subzone by tree species and biotic factor 
 **Climate change and drought**
 
 ...summary text (you can change the title of this section, as relevant for the tree species)...
+- The poplar borer prefers trees growing on poor sites! [@burleigh2014_forest_damage_bc]
+-Drought can predispose trees to wood borer attacks [@nrcan2011_cottonwood_crown_borer]
+
 
 # Management Recommendations
 ## Text1
