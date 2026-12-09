@@ -262,18 +262,22 @@ species_outlooks_intro_ui <- function() {
 
 ## species outlook cards
 species_outlooks <- data.frame(
-  code = c("Cw", "Fd", "Pl","Sx"),
+  code = c("Cw", "Fd", "Pl","Sx", "Py", "Hw"),
   common_name = c(
     "Western redcedar",
     "Douglas-fir",
     "Lodgepole pine",
-    "Interior spruce"
+    "Interior spruce",
+    "Ponderosa pine",
+    "Western hemlock"
   ),
   scientific_name = c(
     "Thuja plicata",
     "Pseudotsuga menziesii",
     "Pinus contorta",
-    "Picea engelmannii × glauca"
+    "Picea engelmannii × glauca",
+    "Pinus ponderosa",
+    "Tsuga heterophylla"
   ),
   description = c(
     paste(
@@ -295,21 +299,35 @@ species_outlooks <- data.frame(
       "View the province-wide CCISS outlook for Interior spruce,",
       "including historical suitability, future projections,",
       "and forest health considerations."
+    ),
+    paste(
+      "View the province-wide CCISS outlook for Interior spruce,",
+      "including historical suitability, future projections,",
+      "and forest health considerations."
+    ),
+    paste(
+      "View the province-wide CCISS outlook for Interior spruce,",
+      "including historical suitability, future projections,",
+      "and forest health considerations."
     )
   ),
   image = c(
     "images/Cw_shadow.gif",
     "images/Fd_shadow.gif",
     "images/Pl_shadow.gif",
-    "images/Sx_shadow.gif"
+    "images/Sx_shadow.gif",
+    "images/Py_shadow.png",
+    "images/Hw_shadow.gif"
   ),
   url = c(
     "/spp-outlooks/Cw/",
     "/spp-outlooks/Fd/",
     "/spp-outlooks/Pl/",
-    "/spp-outlooks/Sx/"
+    "/spp-outlooks/Sx/",
+    "/spp-outlooks/Py/",
+    "/spp-outlooks/Hw/"
   ),
-  available = c(TRUE, TRUE, TRUE, TRUE),
+  available = c(TRUE, TRUE, TRUE, TRUE, TRUE, TRUE),
   stringsAsFactors = FALSE
 )
 

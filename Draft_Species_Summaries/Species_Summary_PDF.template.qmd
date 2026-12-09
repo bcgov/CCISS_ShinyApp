@@ -49,14 +49,16 @@ if (!is.character(period) || length(period) != 1L || is.na(period) ||
 period_label <- gsub("_", "-", period, fixed = TRUE)
 fig_path <- @@FIG_PATH_R@@
 edatope <- params$edatope
+available_edatopes <- @@AVAILABLE_EDATOPES_R@@
 if (!is.character(edatope) || length(edatope) != 1L || is.na(edatope) ||
-    !edatope %in% c("all", "C4", "B2", "D6")) {
-  stop("Invalid params$edatope. Choose one of: all, C4, B2, D6.", call. = FALSE)
+    !edatope %in% c("all", available_edatopes)) {
+  stop("Unavailable or invalid params$edatope. Choose one of: ",
+       paste(c("all", available_edatopes), collapse = ", "), call. = FALSE)
 }
-edatopes <- if (edatope == "all") c("C4", "B2", "D6") else edatope
+edatopes <- if (edatope == "all") available_edatopes else edatope
 edatope_labels <- c(C4 = "Medium/mesic (C4)", B2 = "Poor/subxeric (B2)",
                     D6 = "Rich/hygric (D6)")[edatopes]
-orientation <- if (edatope == "all") "landscape" else "portrait"
+orientation <- if (length(edatopes) > 1L) "landscape" else "portrait"
 # knitr passes this dependency into Pandoc's preamble, before page layout is set.
 # No generated/shared configuration file is needed between renders.
 knitr::knit_meta_add(list(rmarkdown::latex_dependency(
@@ -80,11 +82,13 @@ if (length(missing_files)) {
 figure_row <- function(files) {
   stopifnot(length(files) == length(edatopes))
   cat("\\begin{center}\n")
-  panel_width <- if (length(edatopes) == 3L) "0.325" else "0.65"
+  panel_width <- switch(as.character(length(edatopes)), "3" = "0.325", "2" = "0.48", "1" = "0.65")
+  image_options <- if (length(edatopes) == 2L)
+    "width=\\linewidth,height=2.8in,keepaspectratio" else "width=\\linewidth"
   for (i in seq_along(files)) {
     cat("\\begin{minipage}[t]{", panel_width, "\\linewidth}\\centering\n",
         "\\textbf{", edatope_labels[i], "}\\par\\smallskip\n",
-        "\\includegraphics[width=\\linewidth]{", file.path(fig_path, files[i]), "}\n",
+        "\\includegraphics[", image_options, "]{", file.path(fig_path, files[i]), "}\n",
         "\\end{minipage}", if (i < length(files)) "\\hfill\n" else "\n",
         sep = "")
   }
