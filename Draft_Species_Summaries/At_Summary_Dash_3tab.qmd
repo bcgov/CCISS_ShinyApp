@@ -499,7 +499,9 @@ Intense attack from larval defoliators might kill young trees, but some insects 
 
 Boring insects (such as the Poplar borer, *Saperda calcarata*) tend to weaken stems both directly, by creating tunnels through the wood, and indirectly by attracting woodpecker predators that create holes to access the larvae [@burleigh2014_forest_damage_bc]. This damage rarely causes mortality but makes infested trees vulnerable to secondary infections and damage.
 
+Fungal pathogens of At tend to enter through wounds of living trees. Aspen trunk rot (*Phellinus tremulae*) is the most common fungal pathogen of At, causing an estimated 90-95% of its wood losses in northeastern BC [@burleigh2014_forest_damage_bc], due to the early wood staining it causes as well as the more advanced heart rot. Despite its economic impact, it is an ecologically important decomposer that softens the heartwood in a way that makes it easy to excavate by cavity nesting birds [@burleigh2014_forest_damage_bc]. Other fungal pathogens of At include  white mottled rot (*Ganoderma applanatum*), cankers like the sooty bark canker (*Encoelia pruinosa *, which is the most damaging aspen canker in northern and interior BC, causing rapid rot particularly in mature stands), and shoot blights like the aspen shoot blight (*Venturia macularis*) which infect new shoots and leaves via wind and rain dispersal of spores. At is also infrequently infected by root diseases, such as armillaria root disease (*Armillaria ostoyae*)[@burleigh2014_forest_damage_bc; @NRCanTremblingAspen].
 
+Conifer-aspen rust is a fungal pathogen that obligately alternates between aspen and conifer hosts to complete its life cycle. It causes minor to moderate defoliation in At but inflicts more serious damage on conifer seedlings, particularly Douglas-fir, larch, and pine species [@Callan2024ConiferAspenRust].
 
 Notes to delete:
 *Foliage/bud damage*
@@ -519,6 +521,7 @@ To view forest health risk across BGC subzone by tree species and biotic factor 
 ...summary text (you can change the title of this section, as relevant for the tree species)...
 - The poplar borer prefers trees growing on poor sites! [@burleigh2014_forest_damage_bc]
 -Drought can predispose trees to wood borer attacks [@nrcan2011_cottonwood_crown_borer]
+- Wetter climates have higher infection rates and impacts from aspen shoot blight (*Venturia macularis*), which can kill most regenerating shoots in severe cases [@burleigh2014_forest_damage_bc]
 
 
 # Management Recommendations
