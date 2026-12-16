@@ -78,7 +78,7 @@ In the maps below, each colour represents the species environmental suitability 
 #| out-width: 100%
 #| out-height: 100%
 #| padding: 0px
-#| fig-cap: SUMMARIZE C4 TRENDS
+#| fig-cap: Environmental suitability for Bl is high (E1) in much of the medium/mesic edatopes within its range, especially in the ESSF across the province and the SBSwk subzones of the central plateau. Suitability is moderate (E2) in dry subzone BWBSdk in the northwest and the dry and moist subzones SBSdw/mk in the central plateau. Suitability drops to low (E3) in the SWB in northern BC, in very dry MSxv in the central plateau, and the ICHmw2 in southeastern BC. Remaining areas (in white) are unsuitable for Bl under historic climates on medium/mesic sites. 
 
 fig("Historic_Suit_Map.Bl.C4.png")
 ```
@@ -91,7 +91,7 @@ fig("Historic_Suit_Map.Bl.C4.png")
 #| out-width: 100%
 #| out-height: 100%
 #| padding: 0px
-#| fig-cap: SUMMARIZE B2 TRENDS
+#| fig-cap: In poor/subxeric edatopes, the environmental suitability for Bl is typically low (E3) or moderate (E2). Suitability is low (E3) in dry subzones, especially at low elevations, where low moisture already limits growth. In northern BC, suitability is low throughout much of the interior, especially the SWB, but increases toward the coast in northwestern BC. In southern BC, suitability is low through much of the central plateau at mid-elevations, only increasing to moderate or high at higher elevations in the Columbia and Rocky Mountains. Suitability is moderate (E2) in the MH and ESSF in the Coast Mountains where the heavy coastal snowpack limits growth. Remaining areas (in white) are unsuitable for Bl under historic climates on poor/subxeric sites.
 
 fig("Historic_Suit_Map.Bl.B2.png") 
 
@@ -105,7 +105,7 @@ fig("Historic_Suit_Map.Bl.B2.png")
 #| out-width: 100%
 #| out-height: 100%
 #| padding: 0px
-#| fig-cap: SUMMARIZE D6 TRENDS
+#| fig-cap: Environmental suitability of the rich/hygric edatopes in Bl’s range is only high (E1) in limited parts of the ESSF across the province; ICH and MSdk in the Rocky Mountains; and moist cool subzones in the north (e.g., ESSFmc, SWBmk, ICHwc, SBSvc). Suitability drops to moderate (E2) for most of the rich/hygric edatopes in range, including the MH on the coast and the MS, ESSF and SBS in the central and southern interior. Suitability is low (E3) in the northern SWBun1.
 
 fig("Historic_Suit_Map.Bl.D6.png")
 ```
@@ -116,7 +116,9 @@ fig("Historic_Suit_Map.Bl.D6.png")
 
 The pie chart to the right depicts the distribution of the total environmentally suitable area of Bl in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
 
-...summary text...
+Most of the suitable area for Bl is in the interior. Nearly half of the suitable area for Bl in BC is found in the ESSF zone, which covers much of BC’s high-elevation continental climates, including the leeward side of the Coast Mountains, the Columbia Mountains and Rocky Mountains, where Bl is a key species alongside Engelmann spruce (Burns and Honkala 1990). The SBS zone has the second largest suitable area for Bl, including much of the northern part of the interior plateau at mid-elevations.
+
+In southern and southeastern BC, suitable area for Bl typically includes the low-mid elevation ICH, the mid-elevation MS, and the subalpine ESSF, which typically occur along an elevational gradient. Bl occurs less frequently in the CWH, SBPS, and IDF. Most of the suitable area for Bl in northern BC is in the northwestern ICH and the interior SWB and BWBS alongside white spruce and lodgepole pine. On the windward side of the Coast Mountains, Bl mostly occurs in the subalpine MH zone, where it tends to dominate with mountain hemlock.
 
 
 ### Pie chart
@@ -498,21 +500,35 @@ Increases in suitable area over time for Bl are projected into high elevation al
 
 **Biotic factors**
 
- Western balsam bark beetle, western spruce budworm, root and butt rots (Alexander et al. 1990; Tree Species Compendium).
+_Bark beetle_
 
-For more information see the [Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf). 
-To view forest health risk across BGC subzone by tree species and biotic factor see the "Forest Health" tab of the [By-BEC Portal](https://thebeczone.ca/shiny/bybecmap/).
+Mature stands are highly susceptible to Western balsam bark beetle (Dryocoetes confuses), which has been the primary source of Bl forest disturbance in recent decades (Howe et al. 2022; Maclauchlan et al. 2023; Maclauchlan 2016). Bl is the primary host for the Western balsam bark beetle, which carries the fungus Ceratocystis dryocoetidis (Grosmannia dryocoetidis), a lesion-causing fungus that can girdle trees and is responsible in large part for mortality associated with this pest (Burleigh et al. 2014; McMillin et al. 2017). 
 
-## Climate change/drought
+_Defoliating insects_
 
-**Climate change and drought**
+Bl is the most easily damaged of all true firs by the Balsam woolly adelgid (Adleges piceae), most commonly in southwestern BC; although all ages are susceptible, large trees are attacked most often (Alfaro and Fuentealba 2015; Burleigh et al. 2014). Young stands are highly vulnerable to the Western spruce budworm (Choristoneura occidentalis), especially in spruce-fir forests (Alfaro et al. 2014; Alfaro and Fuentealba 2015; Burns and Honkala 1990). Bl of all ages are also primary hosts for the 2-year-cycle budworm (Choristoneura biennis), defoliator (Burleigh et al. 2014). Other less common pests include the Western false hemlock looper, Western hemlock looper, and Western blackheaded budworm. 
 
-...summary text (you can change the title of this section, as relevant for the tree species)...
+_Fungal pathogens_
 
-## text section
+Bl is susceptible to rusts including fir broom rust (Melampsorella caryophyllacearum) as well as fir-fireweed rust (Pucciniastrum epilobii), especially in young plantations with fireweed. Bl of all ages are also vulnerable to Delphinella species (Burleigh et al. 2014; Burns and Honkala 1990). Root disease caused by Armillaria species present a high hazard to Bl in southeastern BC. Rhizina root disease (Rhizina undulata) also presents a high hazard in the Coast Mountains and southeastern BC. There is a moderate to high hazard posed by Annosus root disease in the ESSF across the province, moderate hazard from laminated root rot in southern BC, and low hazard from Tomentosus root rot in the SBS (by-BEC).
 
-**Extra climatic factors**
- -fire and windthrow are not accounted for in CCISS, but can be important for Bl. 
+_Dwarf mistletoe_
+
+Larch dwarf mistletoe may affect Bl in the southeastern interior, although Bl is not a primary host (Burleigh et al. 2014).
+
+For more information see the [Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf). To view forest health risk across BGC subzone by tree species and biotic factor see the "Forest Health" tab of the [By-BEC Portal](https://thebeczone.ca/shiny/bybecmap/).
+
+## Abiotic factors
+
+**Abiotic factors**
+
+Although Bl is considered a drought tolerant species, Bl establishment is highly limited by moisture deficits (Alexander et al. 1990; Andrus et al. 2018; Haghshenas and Wood 2025). Early- and late-season droughts in the 20th century have been associated with increased Bl mortality risk in the Rocky Mountains in Colorado (Bigler et al. 2007). Shallow roots also make Bl highly susceptible to windthrow (Burns and Honkala 1990). Bl is very vulnerable to fire because of its thin bark, especially when young (Burns and Honkala 1990). Rots and rust increase risk of windthrow (Burns and Honkala 1990). Bl is typically highly resistant to freezing and snow.
+
+## Climate change-forest health interactions
+
+**Climate change-forest health interactions**
+
+Drought and increased summer temperatures increase stress, which makes Bl more vulnerable to mortality from Western balsam bark beetle and Armillaria species (Lalande et al. 2020; McMillan et al. 2017). Although drought increases stress and/or mortality at subcontinental scales, regional and local site factors important (Harvey et al. 2021). Longer growing seasons, increased degree day accumulation, and drought were associated with Western balsam bark beetle outbreaks in BC from 1998 to 2019; the population range has also shifted higher in both latitude and elevation due to longer growing seasons and greater degree day accumulation (Howe et al. 2022). 
 
 # Management Recommendations
 ## Text1
