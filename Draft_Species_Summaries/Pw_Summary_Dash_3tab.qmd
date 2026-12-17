@@ -1,0 +1,562 @@
+---
+title: "Western white pine (Pw)"
+format: 
+  dashboard:
+    logo: images/BCID_H_RGB_rev.png
+    scrolling: true
+    orientation: rows
+    css: dashboard.css
+    embed-resources: true
+bibliography: referencesPw.bib
+csl: apa.csl
+---
+
+```{r}
+#| label: load-packages
+#| message: false
+library(tidyverse)
+library(gt)
+
+#Use this to set up the file path for all figures saved in ccissr. 
+fig_path <- "./Figures/Pw" #set species and edit all figure names
+
+# Wrapper function for loading figures
+fig <- function(filename) {
+  knitr::include_graphics(file.path(fig_path, filename))
+} #use fig("filename.png") inside an r chunk to insert the figure where it belongs below
+```
+
+# Western white pine
+
+## Summary info for Pw
+
+### Col - Tree image {width="20%"}
+
+```{r}
+#| echo: false
+#| fig-alt: "Silhouette of mature western white pine tree"
+#| fig-cap: "Western white pine (*Pinus monticola*) <br> Image credit: NRCan"
+#| out.width: "75%"
+
+fig("Pw_shadow.gif")
+```
+
+### Col - Welcome text {width="80%"}
+
+**Western white pine (abbreviated as Pw) is found in lower to mid-elevation forests of southern coastal and wet interior British Columbia. The CCISS model projects an overall expansion in suitable area for this species across BC over the 21st century, driven by increases in suitable area at higher elevation and further north beyond its historical range. However, this broad expansion is partially offset by a decrease in suitable area in the hottest and driest parts of its range, particularly in valley bottoms of the Columbia Mountains, where warmer, drier conditions exceed its moisture requirements.** <br>
+
+While the CCISS tool offers valuable insights into broad-scale trends, summarized here by species, suitability projections must be interpreted with caution. Many areas of projected change are also areas with high uncertainty in climate predictions. Furthermore, factors such as soil texture, drainage, land-use history, forest health pressures, and biotic interactions (e.g., competition or browsing) can strongly influence actual outcomes on the ground. These nuances emphasize the importance of pairing climate tools with on-the-ground knowledge and site-specific judgement when planning future management.
+
+# Reference period
+
+## Summary text
+
+**Species geographic and climatic range**
+
+Western white pine (Pw) is a five-needled pine native to southern British Columbia and the northwestern United States, spanning as far south as the Sierra Nevada in central California [@graham_western_1990]. It is a member of the white pine group, *Pinus* subgenus *Strobus*. Pw occurs in both coastal and interior regions. On the coast of BC, Pw is found on Vancouver Island and the adjacent mainland, from Bute Inlet southward. In the interior of BC, Pw is found near Quesnel Lake southward through the Columbia Mountains. Pw is the only five-needled pine that grows at low elevation in the mountains of western Canada [@noauthor_western_2024], reaching higher elevations near the coast. 
+
+Pw is best adapted to cool temperate and cool mesothermal climates [@noauthor_western_2025]. Pw thrives on a wide variety of sites from wet sites (e.g. skunk cabbage sites) to dry sandy soils and rocky sites [@noauthor_western_2024; @noauthor_western_2025]. It grows best in moist valleys and on gentle slopes [@noauthor_western_2024], and on fresh--moist soil moisture regimes and rich--very rich soil nutrient regimes [@noauthor_western_2025]. Pw grows well in calcium-rich soils and is sensitive to calcium deficiency [@noauthor_western_2025]. When deprived of calcium, the roots dieback, and Pw becomes more vulnerable to drought [@noauthor_western_2025]. 
+
+Pw is moderately shade tolerant [@noauthor_western_2024]. Its regeneration is dependent on disturbance, especially fire, to create stand openings [@graham_western_1990]. In BC, Pw grows predominantly in even-aged, post-fire, mixed-species stands with a variety of species, and usually persists to late seral stages [@noauthor_western_2025]. It co-occurs with Pacific silver fir, grand fir, subalpine fir, western larch, Engelmann spruce, Douglas-fir, western redcedar, and western hemlock. It is present in early, mid, and late stages of secondary succession; a minor component in the old-growth stands in cool temperate and mesothermal climates [@noauthor_western_2025].
+
+Pw has experienced population declines across its distribution due to the interacting factors of fire suppression and white pine blister rust. Fire suppression has limited Pw's ability to regenerate, instead favouring more shade tolerant species. Pw is highly susceptible to white pine blister rust, caused by the non-native fungal pathogen *Cronartium ribicola*, introduced to BC in the early 20th century, spreading across PW's range by 1930 [@hunt_history_2009]. White pine blister rust has led to widespread mortality of Pw trees of all ages and has limits natural regeneration, discussed further in the "Forest Health" tab. Additionally, in the early 20th century Pw was targeted for timber harvest because of their size and quality of wood. For example, in the West Kootenays loggers traveled long distances to selectively harvest Pw [@hunt_history_2009]. These factors combined have resulted in a decreased distribution and lower densities of Pw throughout its current range.
+
+**Pw environmental suitability Outside Home Range (OHR)**
+
+There is evidence to suggest that Pw was well suited to the climatic regime of the historical reference period (1961--1990) outside of its current range. 
+
+Outside Home Range (OHR) environmental suitability ratings have been added for species that have been capable of successful establishment, productivity, and resilience in this area for at least several decades as evidenced in long-term successful plantings of the species [@mackenzie_addition_2025]. In other words, the area lies within the species’ historic fundamental, but not realized, niche. These trees may not occur naturally in the area of interest due to low migration rates, geographic isolation, or other non-climatic factors, but will likely be successful in this area immediately. 
+
+There have been successful operational and research off-site trials of Pw for >30 years in the ICHmc2 in the Skeena region, and OHR species suitability ratings have been added. Pw is highly suitable (E1) on ICHmc2/01, /03 and /04, is moderately suitable (E2) on ICHmc2/03 and /05, and has low suitability (E3) on ICHmc2/04. 
+
+Pw is likely suitable in other regions as well, however, the CCISS tool does not currently include the full extent of Pw suitability outside of home range, resulting in a large distance between the historical range of Pw and OHR suitabilities currently included in CCISS. Additional modeling and expert knowledge is needed to complete the distribution of Pw OHR suitability. This work is ongoing and will be documented and integrated into the CCISS tool.
+
+**Species environmental suitability during the reference period (1961--1990)**
+
+In the maps below, each colour represents the species environmental suitability during the historical reference period\* of 1961--90 as determined by expert ratings. Green represents a high suitability (E1 rating), blue represents moderate suitability (E2), yellow represents low suitability (E3), and white indicates areas that are unsuitable for the species. See [CCISS Documentation tab \> Methods \> Environmental Suitability Ratings](https://bcgov-ffec.ca/cciss-docs/Methods.html#environmental-suitability-ratings) for more detailed definitions and information on the expert rating process.
+
+\*Notes on terminology: 1) The historical reference period is sometimes referred to as the "baseline" or simply "historical" or "reference" period. 2) Edatope refers to the combination of relative soil nutrient regime and soil moisture  regime at a given site which align with distinct site series in a given biogeoclimatic unit. Here we provide three of the possible edatopes as examples: the B2 edatope representing nutrient-poor and relatively dry (subxeric) sites; the C4 edatope representing nutrient-medium and moisture-average (mesic) sites; and the D6 edatope representing nutrient-rich and relatively moist (hygric) sites.
+
+## Reference period plots
+
+### Reference period maps {.tabset}
+
+#### Medium/mesic (C4)
+
+```{r}
+#| title: Environmental suitability in medium/mesic (C4) edatopes under baseline climate (1961-1990)
+#| fig-asp: 1
+#| out-width: 100%
+#| out-height: 100%
+#| padding: 0px
+#| fig-cap: On medium/mesic sites Pw environmental suitability is high (E1) in the ICHmw1 in the central Rocky Mountain Trench and the ICHmc2 in the Skeena Region. **Note** that the high suitability in the ICHmc2 represents "OHR". Suitability is moderate (E2) at low elevation in the Columbia Mountains, in the very dry to wet ICH subzones (e.g., ICHmw2, ICHdw3, ICHwk1). Suitability is low (E3) at low elevation on the South Coast, in the low elevayion maritime and submaritime CWH subzones surrounding the Georgia Basin (e.g., variants of CWHdm, CHWmm, CWHms), and further up drainages/at higher elevation in the Columbia Mountains (e.g., ICHvk1, ICHmw5). Remaining areas (in white) are unsuitable for Pw under historic climates on medium/mesic sites.
+
+fig("Historic_Suit_Map.Pw.C4.png")
+```
+
+#### Poor/subxeric (B2)
+
+```{r}
+#| title: Environmental suitability in poor/subxeric (B2) edatopes under baseline climate (1961-1990)
+#| fig-asp: 1
+#| out-width: 100%
+#| out-height: 100%
+#| padding: 0px
+#| fig-cap: On poor/subxeric sites Pw environmental suitability is moderate to low (E2 to E3) throughout its interior range at low elevation in the Columbia Mountains and central Rocky Rocky Mountain Trench (ICH subzones). Pw suitability is low (E3) throughout the majority of its coastal range, a low elevation surrounding the Georgia Basin (CWH subzones). Remaining areas (in white) are unsuitable for Pw under historic climates on poor/subxeric sites.
+
+fig("Historic_Suit_Map.Pw.B2.png") 
+
+```
+
+#### Rich/hygric (D6)
+
+```{r}
+#| title: Environmental suitability in rich/hygric (D6) edatopes under baseline climate (1961-1990) 
+#| fig-asp: 1
+#| out-width: 100%
+#| out-height: 100%
+#| padding: 0px
+#| fig-cap: On rich/hygric sites Pw environmental suitability is moderate to low (E2 to E3) throughout its range. Pw has a more limited range on D6 sites in the interior, in the central Columbia Mountains, ICH subzones (e.g. ICHwk1 and ICHmw1) and IDFdm2. On the coast, Pw suitability is moderate (E2) at low elevation surrounding the Georgia Basin (CWHdm1 and CWHdm2). Pw suitability is low (E3) further inland at low elevation (e.g., CWHdm3, CWHds1, CWHms5). Remaining areas (in white) are unsuitable for Pw under historic climates on rich/hygric sites.
+
+fig("Historic_Suit_Map.Pw.D6.png")
+```
+
+### BGC text
+
+**Distribution of Pw across BGC zones**
+
+The pie chart to the right depicts the distribution of the total environmentally suitable area of Pw in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
+
+In the interior, Pw is most abundant in the Interior Cedar-Hemlock (ICH) zone. Pw is a common and often persistent seral species, found alongside Douglas-fir, lodgepole pine, ponderosa pine, and western larch [@centre_for_forest_conservation_genetics_cataloguing_nodate]. Pw is also found in the wetter Interior Douglas-fir (IDF) subzones. 
+
+The tolerance of Pw for dry and cold climates is lower than that of interior Douglas-fir. However, Pw occurs in the lower, southern Engelmann Spruce--Subalpine Fir (ESSF) and Montane Spruce (MS) zones [@noauthor_western_2025].
+
+On the coast, Pw is most abundant in the southern Coastal Western Hemlock (CWH) zone. Pw is considered a minor species of the CWH, occurring in a limited number of the warmer and drier southern subzones, alongside grand fir and big leaf maple, which have similar distributions. Pw also co-occurs alongside the more widespread species of the CWH including western hemlock, western redcedar and Douglas-fir [@noauthor_western_2025; @centre_for_forest_conservation_genetics_cataloguing_nodate]. 
+
+### Pie chart
+
+::: card
+```{r}
+##| title:  Historical range by BGC zone
+##| fig-show: hold
+##| layout-ncol: 2
+#| out-width: "70%"
+#| 
+
+fig("Pw_histpie.png")
+```
+
+**Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+:::
+
+# CCISS projections
+
+## Overall summary
+
+**Future projected environmental suitability for western white pine**
+
+On this page, you will find a visual and interpretive synthesis of the environmental suitability projections calculated using the Climate Change Informed Species Selection [CCISS](https://bcgov-ffec.ca/cciss-docs/) tool, including:
+
+1.  Proportion of the historic range that the species is predicted to remain environmentally suitable (i.e. persist) or become newly suitable (i.e. expand) by site type (edatope).
+
+2.  Predicted mean changes in environmental suitability across its geographic range in BC, by future time period and site type (edatope).
+
+3.  Predicted shifts in total suitable area over time across the province and by biogeoclimatic (BGC) zone.
+
+## Row - broad trends {.spacer-row}
+
+**Broad trends**
+
+<style>
+.card .math.display {
+  font-size: 0.8em;
+}
+</style>
+
+## Row - Bubble plot {height="700px"}
+
+### L Column - Plot description {width="40%"}
+
+::: card
+Western white pine (Pw) is projected to persist within 70-80% of its historically suitable range by the end of the 21st century depending on site type. In addition, the suitable range of Pw is projected to expand over time into an area approximately 2--4 times the size (200--400%) of its historical range. The projected expansion of Pw's suitable area is driven by warming temperatures, resulting in Pw environmental suitability at higher elevation throughout its range, into the Engelmann Spruce--Subalpine Fir (ESSF) and Pw suitability expanding across the Sub-Boreal Spruce (SBS) zone, as future climates are projected to be similar to that of the Interior Cedar--Hemlock (ICH) zone and therefore suitable for Pw.
+
+Note that it is likely that Pw was already suitable outside of its historical range during the reference period. For example, long-term trials in the ICHmc2 (Skeena Region) have demonstrated that Pw was suitable under the historical reference period [@mackenzie_addition_2025]. Additional modeling and expert knowledge is needed to complete the distribution of Pw "Outside of Home Range" suitability. See the CCISS Tool Documentation for more information on [OHR suitability](https://bcgov-ffec.ca/cciss-docs/Methods.html#ohr-suitabilities-included-in-cciss).
+<br>
+
+*Notes on interpretation of persistence and expansion*
+
+Persistence (x-axis) and expansion (y-axis) are subtly different in how they relate to the historical range of the species. Persistence describes the change in environmental suitability within the species historical range. Expansion describes the change in environmental suitability outside of the species historical range. Calculated as follows:
+
+$$\text{Persistence (\%)} =
+\frac{\text{future suitable area within historical range of suitability}}
+{\text{historically suitable area}}
+\times 100$$
+
+$$\text{Expansion (\%)} =
+\frac{\text{future suitable area outside historical range of suitability}}
+{\text{historically suitable area}}
+\times 100$$
+:::
+
+### R Column - Bubble plot {width="60%"}
+
+:::::: panel-tabset
+#### Medium/mesic (C4)
+
+::: card
+```{r}
+#| fill: false
+#| out-width: "60%"
+#| fig-cap: "Projected persistence and expansion of the suitable range of Pw in the SSP2--4.5 emission scenario given current policies for moderate emission mitigation. The black line shows the projected trajectory of change from the 1961--1990 baseline (x-intercept), with black points showing the mean for 20-year time periods. The 2041--2060 time period is the most relevant time period for management planning, shown as the large blue point with species abbreviation respresenting the mean and shaded ellipses plotting the 1-standard deviation error around the mean [@mahony_global_2022]. Other species projections for 2041--2060 are shown for reference as grey mean points and shaded ellipses. The grey dashed line divides the plot to indicate where total suitable area is growing (points above the line) or shrinking (points below the line). Note that all results exclude biogeoclimatic units that do not currently support commercially operable forest, and that expansion (the y-axis) is log-scaled."
+fig("Pw_C4_bub.png") 
+```
+:::
+
+#### Poor/subxeric (B2)
+
+::: card
+```{r}
+#| fill: false
+#| out-width: "60%"
+#| fig-cap: "Projected persistence and expansion of the suitable range of Pw in the SSP2--4.5 emission scenario given current policies for moderate emission mitigation. The black line shows the projected trajectory of change from the 1961--1990 baseline (x-intercept), with black points showing the mean for 20-year time periods. The 2041--2060 time period is the most relevant time period for management planning, shown as the large blue point with species abbreviation respresenting the mean and shaded ellipses plotting the 1-standard deviation error around the mean [@mahony_global_2022]. Other species projections for 2041--2060 are shown for reference as grey mean points and shaded ellipses. The grey dashed line divides the plot to indicate where total suitable area is growing (points above the line) or shrinking (points below the line). Note that all results exclude biogeoclimatic units that do not currently support commercially operable forest, and that expansion (the y-axis) is log-scaled."
+
+fig("Pw_B2_bub.png") 
+```
+:::
+
+#### Rich/hygric (D6)
+
+::: card
+```{r}
+#| fill: false
+#| out-width: "60%"
+#| fig-cap: "Projected persistence and expansion of the suitable range of Pw in the SSP2--4.5 emission scenario given current policies for moderate emission mitigation. The black line shows the projected trajectory of change from the 1961--1990 baseline (x-intercept), with black points showing the mean for 20-year time periods. The 2041--2060 time period is the most relevant time period for management planning, shown as the large blue point with species abbreviation respresenting the mean and shaded ellipses plotting the 1-standard deviation error around the mean [@mahony_global_2022]. Other species projections for 2041--2060 are shown for reference as grey mean points and shaded ellipses. The grey dashed line divides the plot to indicate where total suitable area is growing (points above the line) or shrinking (points below the line). Note that all results exclude biogeoclimatic units that do not currently support commercially operable forest, and that expansion (the y-axis) is log-scaled."
+
+fig("Pw_D6_bub.png") 
+```
+:::
+::::::
+
+## Row {.spacer-row}
+
+**Suitability changes**
+
+## Row - Maps {height="800px"}
+
+### L col {width="35%"}
+
+::: card
+The CCISS model predicts warmer temperatures will result in the maintenance of Pw suitability within most of its historical range. Loss of Pw suitability is projected for low-elevation valleys of the Columbia Mountains (ICH) and dry coastal sites (CWH). Additionally, the total area suitable for Pw is projected to increase, with the expansion of Pw suitability at higher elevation (ESSF) and further north throughout the sub-boreal region (SBS).
+
+The suitable range of Pw is projected to expand (yellow shades on the map) into into previously unsuitable areas at higher elevations and more northern latitudes, especially on mesic (C4) site types. In the Columbia Mountains, Pw is expected to become suitable into the lower Engelmann Spruce--Subalpine Fir (ESSF) subzones above its current range in the Interior Cedar--Hemlock (ICH). For example, ESSFwh1 and ESSFwc2 where climate futures are projected to be similar to the moist warm (mw) ICH subzone/variants. The suitable range of Pw is also projected to expand across the sub-boreal region of the Interior Plateau, between Prince George and Smithers. Future climate conditions are projected to be ICH-like, suggesting that much of this area will become low to moderately suitable (E2-E3) for Pw by 2100 (especially on mesic C4 sites).  
+
+The CCISS model predicts declining suitability (red shades on the map) in portions of Pw's range in the interior and the loss of suitability (black on the map) in the warmest driest valley bottoms, on all sites types. For example suitability is expected to decline in the moist warm (mw) ICH subzone/variants, from moderate (E2) to low (E3) suitability, as future climate projections are similar to warmer/drier ICH units, or similar to the climate of the CWHds1. A loss of environmental suitability is predicted in the very dry and dry ICH subzones (e.g. ICHdw1, ICHxwa), where future climate projections are similar to the Interior Douglas-fir (IDF), Bunchgrass (BG), or Coastal Mixed Evergreen (CMX, a zone from the US) zones. 
+
+Pw suitability is projected to be maintained (grey on the map) within most its historical range in low elevation Coastal Western Hemlock (CWH) subzones on the South Coast on mesic (C4) sites. Future climate projections are for warmer CWH units either from lower elevation or from further south along the coast (e.g. CWHxm_WA from Washington State), which are suitable for Pw. Suitability is declining or lost on dry (B2) coastal sites, e.g., CWHdm1 a low elevation dry maritime subzone surrounding the Georgia Basin. 
+
+The suitability change map shows declining suitability in the ICHmc2, in the Skeena region. This is an area where suitability ratings were added for Pw outside of home range ([OHR suitability](https://bcgov-ffec.ca/cciss-docs/Methods.html#ohr-suitabilities-included-in-cciss)). During the reference period Pw was highly suitable (E1). It is likely that suitability will be maintained into the future, as future climate projections are similar to the ICHmw3 or CWHds1, where Pw has moderate (E2) or low (E3) suitability, respectively. 
+
+:::
+
+### R col {width="65%"}
+
+:::::::: {.card .fit-screen-card}
+::::::: card-body
+:::::: panel-tabset
+#### Medium/mesic (C4)
+
+::: panel-tabset
+##### 2001–2020
+
+```{r}
+#| label: 2001-C4
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+
+fig("One_panel.Pw.C4.2001_2020.png")
+```
+
+##### 2021–2040
+
+```{r}
+#| label: 2021-C4
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)." 
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.C4.2021_2040.png")
+```
+
+##### 2041–2060
+
+```{r}
+#| label: 2041-C4
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)." 
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.C4.2041_2060.png")
+```
+
+##### 2061–2080
+
+```{r}
+#| label: 2061-C4
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)." 
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.C4.2061_2080.png")
+```
+
+##### 2081–2100
+
+```{r}
+#| label: 2081-C4
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.C4.2081_2100.png")
+```
+:::
+
+#### Poor/subxeric (B2)
+
+::: panel-tabset
+##### 2001–2020
+
+```{r}
+#| label: 2001-B2
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.B2.2001_2020.png")
+```
+
+##### 2021–2040
+
+```{r}
+#| label: 2021-B2
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.B2.2021_2040.png")
+```
+
+##### 2041–2060
+
+```{r}
+#| label: 2041-B2
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.B2.2041_2060.png")
+```
+
+##### 2061–2080
+
+```{r}
+#| label: 2061-B2
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.B2.2061_2080.png")
+```
+
+##### 2081–2100
+
+```{r}
+#| label: 2081-B2
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.B2.2081_2100.png")
+```
+:::
+
+#### Rich/hygric (D6)
+
+::: panel-tabset
+##### 2001–2020
+
+```{r}
+#| label: 2001-D6
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.D6.2001_2020.png")
+```
+
+##### 2021–2040
+
+```{r}
+#| label: 2021-D6
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false 
+#| out-width: 65%
+
+fig("One_panel.Pw.D6.2021_2040.png")
+```
+
+##### 2041–2060
+
+```{r}
+#| label: 2041-D6
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.D6.2041_2060.png")
+```
+
+##### 2061–2080
+
+```{r}
+#| label: 2061-D6
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.D6.2061_2080.png")
+```
+
+##### 2081–2100
+
+```{r}
+#| label: 2081-D6
+#| fig-cap: "Mean change in species environmental suitability from the reference period (1961--1990), with shades of yellow representing areas of new suitability, blue shades representing increased suitability, red shades representing decreased suitability, and black representing a complete loss of suitability (left). Mean change in suitability ranking by BGC zone; boxplot whiskers extend to the 5th and 95th percentiles (right)."
+#| fill: false
+#| out-width: 65%
+
+fig("One_panel.Pw.D6.2081_2100.png")
+```
+:::
+::::::
+:::::::
+::::::::
+
+## Row - Shifts in BGC suitability {.spacer-row}
+
+**Shifts in suitable area**
+
+## Row - Suitability area: alluvial plots {height="800px"}
+
+### Col - Alluvial figure {.tabset width="60%"}
+
+#### Medium/mesic (C4)
+
+::: card
+```{r}
+#| title: Change in total suitable area over time, across BGC zones
+#| fig-cap: Projected changes in Pw suitable area in BC (km^2^) over time by biogeoclimatic zone (colours) within representative site types/edatopes (tabs). The first period (1961--1990) is the historical reference period, where suitability is based on expert ratings. Subsequent periods are CCISS model projections that combine reference-period suitability with current or future climate data. Bars show changes over time in the projected spatial distribution of suitable climate types for the focal species, representing changes in suitable area across the province. <br>**Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| expandable: false
+#| out-width: "75%"
+#| padding: 0px
+ 
+
+fig("Pw_C4_alluv.png")
+
+```
+
+:::
+
+#### Poor/subxeric (B2)
+
+::: card
+```{r}
+#| title: Change in total suitable area over time, across BGC zones
+#| fig-cap: Projected changes in Pw suitable area in BC (km^2^) over time by biogeoclimatic zone (colours) within representative site types/edatopes (tabs). The first period (1961--1990) is the historical reference period, where suitability is based on expert ratings. Subsequent periods are CCISS model projections that combine reference-period suitability with current or future climate data. Bars show changes over time in the projected spatial distribution of suitable climate types for the focal species, representing changes in suitable area across the province. <br>**Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| expandable: false
+#| out-width: "75%"
+#| padding: 0px
+
+fig("Pw_B2_alluv.png")
+
+```
+
+:::
+
+#### Rich/hygric (D6)
+
+::: card
+```{r}
+#| title: Change in total suitable area over time, across BGC zones
+#| fig-cap: Projected changes in Pw suitable area in BC (km^2^) over time by biogeoclimatic zone (colours) within representative site types/edatopes (tabs). The first period (1961--1990) is the historical reference period, where suitability is based on expert ratings. Subsequent periods are CCISS model projections that combine reference-period suitability with current or future climate data. Bars show changes over time in the projected spatial distribution of suitable climate types for the focal species, representing changes in suitable area across the province. <br>**Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| expandable: false
+#| out-width: "75%"
+#| padding: 0px
+
+fig("Pw_D6_alluv.png")
+
+```
+
+:::
+
+### Col - description {width="40%"}
+
+Pw's total suitable area is projected to expand across BC over the 21st century on all site types, driven by the expansion of suitable area in the SBS and ESSF, and increases in suitable area in the ICH and CWH (as well as smaller areas in the MS, MH and BWBS).
+
+Much of the Sub-Boreal Spruce (SBS) zone in the northern portion of the Interior Plateau is projected to become warmer and wetter, shifting towards Interior Cedar--Hemlock (ICH)-like climate in the future. These climates are suitable for Pw expanding the total suitable area. 
+
+Warming temperatures are the driving increases in suitable area for Pw projected at higher elevation, above its current range. The Engelmann Spruce--Subalpine Fir (ESSF) occurs above Pw's current range in ICH subzones of the Columbia Mountains. Warming temperatures are projected to shift the climate of the ESSF to ICH-like climate. Similarly, the Montane Spruce (MS) zone occurs above a portion of Pw's range in the ICH and the Mountain Hemlock (MH) zone occurs above the CWH on the coast, portions of these zones will also become suitable for Pw.
+
+The CCISS model projects increases in suitable area in the Coastal Western Hemlock (CWH) zone, outside of its historical range in the Georgia Depression, into wetter CWH subzones at higher elevation and further north. This includes the CWHvm variants (1 through 4), which are projected to shift to climate similar to the CWHdm2 (or CWHdm3 or CWHmm1), a drier subzone which is suitable to Pw.  
+
+There is also a slight increase in suitable area in the Interior Cedar--Hemlock (ICH) zone. Within the ICH, the area suitable to Pw is projected to shift. Suitability declines and is lost from the hottest and driest areas, valley bottoms of the Columbia Mountains and suitability increases/expands at higher elevation. For example, there is a projected increase in suitability in the ICHwk4, east of Quesnel and Prince George, and expansion of Pw suitability into the ICHwk3 and ICHvk2 in the Northern Rocky Mountain Trench (near the northern limit of the Columbia Mountains ICH). These subzones are expected to shift to climates similar to warmer ICH subzones that are suitable to Pw. 
+
+# Forest health
+
+## Biotic factors text
+
+**Biotic factors**
+
+The principal threats to western white pine (Pw) populations are white pine blister rust, fire suppression, succession, mountain pine beetle and climate change. The combination of these interacting factors have already caused major changes in species distribution and abundance [@loehman_modeling_2011]. 
+
+The most prominent disease of Pw is white pine blister rust (WPBR), caused by the introduced pathogen *Cronartium ribicola*. WPBR was introduced to BC in the early 20th century from Asia via Europe and spread through the province until 1930, when it was common throughout the Pw range [@hunt_history_2009]. WPBR alternates between five-needle pines (white pines; western white pine, whitebark pine and limber pine in BC) and Ribes spp. (currants/gooseberries) [@noauthor_white_2024]. Infection takes place through needles in the fall and many tiny dots appear on the needles the following spring. The fungus then grows into and down the branch toward the stem. It grows in the phloem and bark with no visible symptoms for at least three years before spores are produced. In the spring of the 3rd or 4th year white blisters break through the bark [@noauthor_white_2024]. The white fruiting bodies in turn produce orange spores that will be disseminated by the wind and infect plants in the Ribes family. WPBR causes damage and can kill trees of all sizes by girdling the tree. In general, smaller trees are killed more quickly. It is also common to see white pines with dead tops [@noauthor_white_2025]. 
+
+WPBR has caused widespread mortality of Pw of all ages and has limited natural regeneration of Pw, leading to population declines of Pw across its distribution [@tomback_blister_2010]. Additionally, for many years regulations did not permit Pw to be counted as part of a successfully regenerated stand and it was cut down when young stands were being spaced  [@hunt_blister-rust-resistant_2004]. In the 1980s BC signed an Memorandum of Understanding to develop blister rust resistant stock of Pw. Over the following decades significant progress was made, identifying Pw with two forms of rust resistance, "difficult to infect seedlings" and " slow-canker-growth resistance" [@hunt_blister-rust-resistant_2004]. The identification of trees exhibiting natural resistance mechanisms has led to a genetic screening program in BC. Now, disease resistant Pw stock is routinely planted [@noauthor_white_2025]. 
+
+Although lodgepole pine and ponderosa pine are the primary hosts of mountain pine beetle (*Dendroctonus ponderosae*), Pw is also vulnerable to attack [@noauthor_western_2025]. Pine engravers may infest Pw, but rarely kill healthy Pw trees. Root and butt rots are not a major concern [@noauthor_western_2025].
+
+For more information see the [Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf). 
+To view forest health risk across BGC subzone by tree species and biotic factor see the "Forest Health" tab of the [By-BEC Portal](https://thebeczone.ca/shiny/bybecmap/).
+
+## Fire and succession 
+
+**Fire suppression and forest succession**
+
+Fire suppression has contributed to the reduced extent and dominance of Pw [@loehman_modeling_2011], shifting stand composition in favour of more shade-tolerant tree species. As a common early seral species with limited shade tolerance, Pw relies on disturbance, especially fire, to create the canopy gaps necessary for competitive seedling establishment [@graham_western_1990]. Pw is considered moderately fire-resistant; while it possesses relatively thin bark and moderately flammable foliage, its high crown base offers protection from surface fires [@graham_western_1990]. Overall, Pw is more fire-resistant than lodgepole pine, though less resistant than ponderosa pine or Douglas-fir [@minore_comparative_1979].
+
+Since the early 1900s, active fire suppression alongside the disruption of Indigenous fire stewardship (i.e. prevention and suppression ~1912-1976) [@copes-gerbitz_transforming_2022] has reduced the prevalence of seral stands, canopy gaps, and stand openings in the interior forests of Pw [@tomback_blister_2010]. Without regular disturbance, more shade-tolerant conifers such as western hemlock, western redcedar, amabilis fir, and subalpine fir (at the upper elevation limits of Pw) have been able to out-compete Pw [@klinka_distribution_2000]. However, modeling from northern Montana suggests that warming temperatures may reverse this trend by increasing Pw abundance over existing climax and shade-tolerant species, primarily because warmer conditions amplify wildfire frequency and extent to create more favourable regeneration opportunities [@loehman_modeling_2011].
+
+## Climate change and drought
+
+**Climate change and drought** 
+
+In addition to white pine blister rust and altered fire regimes, emerging climate-related threats are expected to have profound effects on Pw. Rising temperatures have contributed to outbreaks of mountain pine beetle, while shifts in temperature and precipitation patterns create new physiological stressors. In particular, prolonged periods of drought can trigger pole blight in 40- to 100-year-old stands, a physiological disorder linked to rootlet deterioration in certain soils, leading to dieback and eventual tree mortality [@graham_western_1990]. For example, there was widespread mortality of Pw between 1935 and 1960 following the 1916--1940 drought in the US range of Pw. In the future increasingly warm and dry conditions may elevate drought stress. Consistent with these moisture limitations, the CCISS model projects that suitable habitat for Pw in BC will decline in the hottest and driest parts of its range, particularly in the valley bottoms of the Columbia Mountains where future conditions exceed its moisture requirements. Nevertheless, these localized losses are projected to be offset by an overall expansion in suitable area across the province over the 21st century, driven by newly suitable habitat at higher elevations and further north beyond its historical range. The complex interactions of white pine blister rust, altered fire regimes, drought, a warming climate, and mountain pine beetle are together expected to substantially alter the stand dynamics and distribution of Pw across its range.
+
+# References
+
+**Works Cited**
+
+::: {#refs}
+:::
+
+## Other reference materials
+
+**Reference materials**
+
+[CCISS tool](https://bcgov-ffec.ca/cciss/)
+
+[Western white pine - in the BC Tree Species Compendium](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture/stocking-standards/tree-species-compendium-index/western-white-pine)
+
+[Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf)
