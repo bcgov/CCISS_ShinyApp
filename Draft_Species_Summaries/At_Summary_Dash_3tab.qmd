@@ -20,6 +20,7 @@ library(gt)
 #Use this to set up the file path for all figures saved in ccissr. 
 fig_path <- "./Figures/At" #set species and edit all figure names
 
+
 # Wrapper function for loading figures
 fig <- function(filename) {
   knitr::include_graphics(file.path(fig_path, filename))
@@ -115,8 +116,6 @@ fig("Historic_Suit_Map.At.D6.png")
 
 **Distribution of At across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area of At in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 Trembling aspen is most abundant in the Boreal White and Black Spruce (BWBS) and warmer Sub-Boreal Spruce (SBS) zones. In the BWBS, it co-occurs often with white spruce, and has high suitability in medium/mesic (C4) sites in the BWBSdk and BWBSmw, moderate (E2) suitability in the BWBSmk, and low (E3) suitability in the BWBSwk. Poor/subxeric (B2) and Rich/hygric edatopes have low suitability for At, except for BWBSvk in the far northwest corner of the province, where B2 sites have moderate suitability. In the SBS, At occurs frequently in younger forests with lodgepole pine and paper birch, and has high suitability in dry subzones (e.g., SBSdk) ...(pausing interpretation here due to bugs in the map)
 
 At also occurs in the wetter and warmer Interior Cedar-Hemlock (ICH) zone, but is not particularly common except in drier areas and areas with more frequent fire disturbance, where it co-occurs with paper birch [@centre_for_forest_conservation_genetics_cataloguing_nodate]. As an example, it has high (E1) suitability in ICHmc1-2 near Smithers, and low (E3) suitability in the nearby ICHvc. Similarly, it occurs infrequently but has high suitability in dry subzones of the Interior Douglas-fir (IDF) zone (e.g., IDFdk5 in the Rocky Mountain Trench).
@@ -130,16 +129,16 @@ At higher elevations, At can be found as a minor tree species in the Montane Spr
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#| 
+#| title: Historical range of At
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of At in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
+
 
 fig("At_histpie.png")
+
 ```
 
-**Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
 :::
 
 # CCISS projections
@@ -171,7 +170,7 @@ On this page, you will find a visual and interpretive synthesis of the environme
 ### L Column - Plot description {width="40%"}
 
 ::: card
-...summary text...
+Trembling aspen (At) is projected to persist within 80-100% of its historically suitable range, and its suitable range is projected to expand into an additional area about 20-100% the size of its historical area. When this expansion is combined with the loss of historically suitable area, the overall suitable area is projected to increase over time (as shown by the blue dot in the figure remaining above the grey dashed line - see figure legend). This trend varies somewhat by site type. In zonal (C4) sites, the total area suitable for At is projected to expand only slightly (up to ~20%) over time, whereas total suitable area in poor/subxeric (B2) and rich/hygric (D6) sites is projected to increase over time. This increase is particularly strong in rich/hygric sites (about 100% expansion), where it is primarily driven by warming temperatures and increases in projected suitability in BGC zones that were previously unsuitable for At (for example, portions of the Engelmann Spruce–Subalpine Fir (ESSF), and Sub-Boreal Pine--Spruce (SBPS)  zones becoming warmer and therefore more suitable for At).
 <br>
 
 *Notes on interpretation of persistence and expansion*
@@ -237,7 +236,7 @@ fig("At_D6_bub.png")
 ### L col {width="35%"}
 
 ::: card
-...summary text...
+...summary text...Aspen is sensitive to drought throught most of its range [@worrall2013aspen]
 
 :::
 
@@ -486,29 +485,25 @@ fig("At_D6_alluv.png")
 
 ### Col - description {width="40%"}
 
-...summary text...
+At’s total suitable area is projected to expand across BC over the 21st century, driven by increases in suitable area in the ESSF and SWB. Additionally there are smaller increases in suitable area in the BAFA, MH, and MS. This broad pattern is offset by a decrease in suitable area in At's historically suitable zones such as the BWBS, SBS, and ICH. 
+(TO-DO: describe other patterns where it goes up vs down across different site types, like IDF)
 
 # Forest health
 
 ## Biotic factors text
 
 **Biotic factors**
+
 There are 33 insect pests and 14 pathogens listed for trembling aspen (At) by [@NRCanTremblingAspen], but overall they present a low (insect) and moderate (fungus) risk to the species [@klinka_distribution_2000]. 
 
 Intense attack from larval defoliators might kill young trees, but some insects (like the Bruce Spanworm, *Operophtera bruceata*) feed early enough in the growing season that infested trees can still grow new leaves [@burleigh2014_forest_damage_bc]. Severe infestation of defoliatiors reduces photosynthesis and water vapour conductance, which can reduce radial growth, or result in branch mortality or top-kill, but does not often lead to full mortality of mature trees. However, trees weakened by repeated defoliation become more susceptible to fungal infection and damage from drought or frost [@burleigh2014_forest_damage_bc].
 
 Boring insects (such as the Poplar borer, *Saperda calcarata*) tend to weaken stems both directly, by creating tunnels through the wood, and indirectly by attracting woodpecker predators that create holes to access the larvae [@burleigh2014_forest_damage_bc]. This damage rarely causes mortality but makes infested trees vulnerable to secondary infections and damage.
 
-Fungal pathogens of At tend to enter through wounds of living trees. Aspen trunk rot (*Phellinus tremulae*) is the most common fungal pathogen of At, causing an estimated 90-95% of its wood losses in northeastern BC [@burleigh2014_forest_damage_bc], due to the early wood staining it causes as well as the more advanced heart rot. Despite its economic impact, it is an ecologically important decomposer that softens the heartwood in a way that makes it easy to excavate by cavity nesting birds [@burleigh2014_forest_damage_bc]. Other fungal pathogens of At include  white mottled rot (*Ganoderma applanatum*), cankers like the sooty bark canker (*Encoelia pruinosa *, which is the most damaging aspen canker in northern and interior BC, causing rapid rot particularly in mature stands), and shoot blights like the aspen shoot blight (*Venturia macularis*) which infect new shoots and leaves via wind and rain dispersal of spores. At is also infrequently infected by root diseases, such as armillaria root disease (*Armillaria ostoyae*)[@burleigh2014_forest_damage_bc; @NRCanTremblingAspen].
+Fungal pathogens of At tend to enter through wounds of living trees. Aspen trunk rot (*Phellinus tremulae*) is the most common fungal pathogen of At, causing an estimated 90-95% of its wood losses in northeastern BC [@burleigh2014_forest_damage_bc], due to the early wood staining it causes as well as the more advanced heart rot. Despite its economic impact, it is an ecologically important decomposer that softens the heartwood in a way that makes it easy to excavate by cavity nesting birds [@burleigh2014_forest_damage_bc]. Other fungal pathogens of At include  white mottled rot (*Ganoderma applanatum*), cankers like the sooty bark canker (*Encoelia pruinosa*, which is the most damaging aspen canker in northern and interior BC, causing rapid rot particularly in mature stands), and shoot blights like the aspen shoot blight (*Venturia macularis*) which infect new shoots and leaves via wind and rain dispersal of spores. At is also infrequently infected by root diseases, such as armillaria root disease (*Armillaria ostoyae*)[@burleigh2014_forest_damage_bc; @NRCanTremblingAspen].
 
 Conifer-aspen rust is a fungal pathogen that obligately alternates between aspen and conifer hosts to complete its life cycle. It causes minor to moderate defoliation in At but inflicts more serious damage on conifer seedlings, particularly Douglas-fir, larch, and pine species [@Callan2024ConiferAspenRust].
 
-Notes to delete:
-*Foliage/bud damage*
-- Aspen serpentine leaf miner (*Phyllocnistis populiella*): mining reduces photosynthesis and water vapour conductance, which in a heavy attack can cause limb dieback or tree mortality. Leaves appear bleached.
-- Leaf skeletonizers, such as the Aspen Skeletonizer (*Phratora purpurea purpurea*).
-- Aspen twoleaf tier (*Enargia decolor*)
--Forest tent caterpillar (*Malacosoma disstria*) mostly attacks At, but also other Populus and Betula spp.
 
 
 For more information see the [Forest Guide to Tree Health](https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/forestry/forest-health/forest-health-docs/field_guide_to_forest_damage_in_bc_web.pdf). 
