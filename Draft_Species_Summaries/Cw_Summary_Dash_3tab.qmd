@@ -173,7 +173,7 @@ On this page, you will find a visual and interpretive synthesis of the environme
 ### L Column - Plot description {width="40%"}
 
 ::: card
-Overall, western redcedar (Cw) is projected to persist within approximately 50--60% of its historically suitable range, while its suitable range is projected to expand over time, to be about 1--1.5 times larger than the historically suitable range. Expansion of Cw's suitable area is projected to be driven by higher temperatures expected under increased warming scenarios, particularly in wetter site types (D6). 
+Overall, western redcedar (Cw) is projected to persist within approximately 50--60% of its historically suitable range, while its suitable range is projected to expand over time, into an area 0.75--1 times the size of the historically suitable range. Expansion of Cw's suitable area is projected to be driven by higher temperatures expected under increased warming scenarios, particularly in wetter site types (D6). 
 
 *Notes on interpretation of persistence and expansion*
 
@@ -504,7 +504,7 @@ fig("Cw_D6_alluv.png")
 ### Col - description {width="40%"}
 
 :::card
-In general, Cw's total suitable area is projected to expand across BC over the 21st century, with increases in suitable area in SBS, ESSF, and MH zones, and relatively stable to slight declines in suitable area in the CWH and ICH zones. 
+In general, Cw's total suitable area is projected to expand across BC over the 21st century, with increases in suitable area in ESSF, SBS, and MH zones, and a relatively stable suitable area in the CWH and ICH zones. 
 
 Many mapped units within the Sub-Boreal Spruce (SBS) zone, especially wetter subzone/variants, are projected to become warmer and wetter over time, shifting towards more Interior Cedar--Hemlock (ICH)-like climates in the future. This likely explains Cw's projected expansion of suitable area into the SBS zone. Similarly, wet variants in the lower elevation portions of the Enegelmann Spruce--Subalpine Fir (ESSF) zone are also projected to undergo shifts toward more ICH-like climates, which means that the increased suitable area projected for Cw in this higher-elevation zone may lead to up-slope movement of the species. The Mountain Hemlock (MH) zone is above the CWH zone in elevation throughout the Coast Mountains and historically supported small populations of Cw at lower elevations of the zone. Warming temperatures are the likely driver of increases in suitable area for Cw projected at higher elevation into the MH zone.
 
