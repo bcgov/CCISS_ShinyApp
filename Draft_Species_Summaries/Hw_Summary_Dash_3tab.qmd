@@ -493,7 +493,7 @@ fig("Hw_D6_alluv.png")
 
 ### Col - description {width="40%"}
 
-Hw's total suitable area is projected to expand over the 21st century, due to an overall fairly stable suitable area in its core range, in the Coastal Western Hemlock (CWH) and Interior Cedar-Hemlock (ICH) zones (despite losses of suitability in drought-prone subzones, as described above), as well as an increase in suitable area particularly in the Engelmann Spruce-–Subalpine Fir (ESSF) and Sub-Boreal Spruce (SBS) zones.
+Hw's total suitable area is projected to expand over the 21st century, due to an overall fairly stable suitable area in its core range, in the Coastal Western Hemlock (CWH) and Interior Cedar-Hemlock (ICH) zones (despite losses of suitability in drought-prone subzones, as described above), as well as an increase in suitable area particularly in the Engelmann Spruce-–Subalpine Fir (ESSF) and Sub-Boreal Spruce (SBS) zones. These patterns apply to all site types, with the greatest increases on C4 (mesic) and D6 (wetter) sites.
 
 Lower elevation portions of the ESSF zone are projected to undergo shifts toward more Interior Cedar–Hemlock (ICH)-like climates, which means that the increased suitable area projected for Hw in this higher-elevation zone may lead to up-slope movement of the species. Many mapped units within the SBS zone (e.g, SBSmk1, SBSwk3, and SBSmc1-2), are also projected to become warmer and wetter over time, shifting towards more ICH-like climates (e.g., ICHmw3) in the future, driving an increase in suitability for Hw. To a much smaller extent in area, this is also true of the Sub-Boreal Pine--Spruce (SBPS) zone.
 
