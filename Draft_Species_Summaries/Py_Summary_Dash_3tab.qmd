@@ -117,8 +117,6 @@ fig("Historic_Suit_Map.Py.D6.png")
 
 **Distribution of Py across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area of Py in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 Py occupies the greatest area in the Interior Douglas-fir (IDF) zone, common in southern IDF subzones on the Thompson Plateau. Py is found on zonal sites of the very dry and dry IDF subzones, alongside Douglas-fir, or less commonly alongside lodgepole pine and western larch. 
 
 Py is also found in the southern Interior Cedar--Hemlock (ICH) subzones, primarily on drier sites at low elevation in the Shuswap and Okanagan Highlands and southern Columbia Mountains. 
@@ -129,12 +127,10 @@ Py is the dominant tree species in the Ponderosa Pine (PP) and Bunchgrass (BG) z
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#| 
-
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Py in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 
 fig("Py_histpie.png")

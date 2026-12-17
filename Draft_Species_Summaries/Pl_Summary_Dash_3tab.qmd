@@ -117,8 +117,6 @@ fig("Historic_Suit_Map.Pl.D6.png")
 
 **Distribution of Pl across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area of Pl in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 Pl occupies the greatest area in the Boreal White and Black Spruce (BWBS) zone in the northeastern corner of BC and in the Sub-Boreal Spruce (SBS) zone in the Central Interior (i.e. northern portion of the Interior Plateau). In the BWBS zone mixed stands of Pl and black spruce are common in upland forests, and on drier sites open Pl -- lichen forests are common. In the SBS zone younger forests are dominated by Pl, alongside trembling aspen and paper birch.
 
 Pl is the dominant species of the Montane Spruce (MS) and Sub-Boreal Pine -- Spruce (SBPS) zones, both small montane zones in the rain shadow of the Coast Mountains. In both zones dry soil moisture conditions and forest fires promote extensive even-aged stands of Pl.
@@ -129,10 +127,10 @@ In the Engelmann Spruce -- Subalpine Fir (ESSF) zone, Pl is a common minor speci
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Pl in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 fig("Pl_histpie.png")
 ```

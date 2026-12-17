@@ -118,8 +118,6 @@ fig("Historic_Suit_Map.Cw.D6.png")
 
 **Distribution of Cw across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area of Cw in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990). 
-
 On the coast, Cw is most abundant in the Coastal Western Hemlock (CWH) zone, especially on mesic to wet sites, where it grows alongside Douglas-fir, grand fir, and bigleaf maple [@egan_ecology_1999]. It also occurs, though less frequently, in the Coastal Douglas-fir (CDF) zone and in the lower elevation of the Mountain Hemlock (MH) zones, where it tends to be subdominant or scattered.
 
 In the interior, it is a key species in the Interior Cedar-Hemlock (ICH) zone, particularly in the wetter subzones of southeastern and central BC, and in the Interior Douglas-fir (IDF) zone, although typically as a minor component. It can also occasionally be found in the wetter subzones of the Sub-Boreal Spruce (SBS), Montane Spruce (MS), Ponderosa Pine (PP), and lower Engelmann Spruce -- Subalpine Fir (ESSF) zones ([Government of British Columbia 2025](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture/stocking-standards/tree-species-compendium-index/western-redcedar)).
@@ -129,12 +127,10 @@ In the interior, it is a key species in the Interior Cedar-Hemlock (ICH) zone, p
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#|
-#| 
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Cw in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 fig("Cw_histpie.png")
 #fig("Cw_histbar.png")

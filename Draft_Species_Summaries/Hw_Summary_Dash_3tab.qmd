@@ -112,8 +112,6 @@ fig("Historic_Suit_Map.Hw.D6.png")
 
 **Distribution of Hw across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area of Hw in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 The majority of Hw's range occurs in the Coastal Western Hemlock (CWH) zone along the coast, where it is the characteristic tree species [@ecosystems_bc_1991; @centre_for_forest_conservation_genetics_cataloguing_nodate]. Hw is the most common tree species and together with western redcedar (Cw) is generally frequent throughout the zone. Hw and Cw co-occur alongside a variety of other species depending on the climate (e.g. Douglas-fir in the drier and warmer subzones; Amabilis fir in the wetter and cooler subzones; yellow-cedar in the wetter subzones) and/or local conditions (e.g. shore pine on very dry or wet sites, alders on disturbed sites, cottonwood on floodplains) [@centre_for_forest_conservation_genetics_cataloguing_nodate].
 
 It is also a characteristic species of the Interior Cedar-Hemlock (ICH) zone in the lower and middle elevations of the Skeena and Nass River drainages, the lower slopes of the Columbia Mountains, and west of the continental divide along the Rocky Mountains. The ICH has high tree species diversity. Hw is the most common tree species, followed by Cw, which co-occur alongside many other tree species. Hw and Cw dominate old-growth stands in most subzones of both the CWH and ICH [@centre_for_forest_conservation_genetics_cataloguing_nodate].
@@ -128,11 +126,10 @@ To a much lesser extent, Hw can also be found in the Montane Spruce (MS) and Sub
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#| 
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Hw in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 
 

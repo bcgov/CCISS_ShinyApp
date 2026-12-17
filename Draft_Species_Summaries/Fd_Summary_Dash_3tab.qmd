@@ -116,8 +116,6 @@ fig("Historic_Suit_Map.Fd.D6.png")
 
 **Distribution of Fd across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area for Fd in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 On the coast, Fd is most abundant in the southern Coastal Western Hemlock (CWH) zone, especially on mesic to wet sites, where it grows alongside western redcedar, grand fir, and bigleaf maple [@egan_ecology_1999]. It also occurs in the Coastal Douglas-fir (CDF) zone, which is characterized by Fd, often with grand fir.
 
 In the interior, Fd is a key species in the southern subzones of the Interior Cedar-Hemlock (ICH) and Sub-Boreal Spruce (SBS) zones, where it is abundant on warm, dry and rich sites. Fd dominates the Interior Douglas-fir (IDF) zone, where open canopy, un-even aged stands of Fd are common. It can also be found in the Montane Spruce (MS) and the lower southern Engelmann Spruce -- Subalpine Fir (ESSF) zones ([Government of British Columbia 2025](https://www2.gov.bc.ca/gov/content/industry/forestry/managing-our-forest-resources/silviculture/stocking-standards/tree-species-compendium-index/douglas-fir)).
@@ -126,12 +124,10 @@ In the interior, Fd is a key species in the southern subzones of the Interior Ce
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#| 
-
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Fd in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 
 fig("Fd_histpie.png")

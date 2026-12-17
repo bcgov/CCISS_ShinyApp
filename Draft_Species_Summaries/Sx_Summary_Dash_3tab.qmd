@@ -114,8 +114,6 @@ fig("Historic_Suit_Map.Sx.D6.png")
 
 **Distribution of Sx across BGC zones**
 
-The pie chart to the right depicts the distribution of the total environmentally suitable area for Sx in BC by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961--1990).
-
 Sx is most abundant in the Boreal White and Black Spruce (BWBS) zone in the northeast of the province, where Sw and aspen forests are common. Sw and balsam popular stands are also found on richer well-drained sites along rivers [@centre_for_forest_conservation_genetics_cataloguing_nodate].
 
 Sx is abundant in the Engelmann Spruce--Subalpine Fir (ESSF) zone, dominated by Se (Sw and Sx are also present). In old growth stands at low to mid-elevations, Se usually dominates the canopy and subalpine fir the understory [@centre_for_forest_conservation_genetics_cataloguing_nodate].
@@ -135,12 +133,10 @@ Sx is also found on wetter cooler sites of the Interior Douglas-fir (IDF) zone a
 
 ::: card
 ```{r}
-##| title:  Historical range by BGC zone
-##| fig-show: hold
-##| layout-ncol: 2
-#| out-width: "70%"
-#| 
-
+#| title: Historical range
+#| out-width: "100%"
+#| fig-cap: Distribution of the total environmentally suitable area of Sx in British Columbia by biogeoclimatic (BGC) zone, based on the climate of the historical reference period (1961–1990). The proportions shown are generated using fractional suitability (E1 area\*1.0, E2 area\*0.75, E3 area\*0.5) aggregated across edatopes (C4, B2, and D6) within each BGC. <br> **Key to BGC zones:** [CCISS Documentation \> Definitions](https://bcgov-ffec.ca/cciss-docs/Definitions.html#biogeoclimatic-ecosystem-classification-bec-codes)
+#| padding: 0px
 
 
 fig("Sx_histpie.png")
